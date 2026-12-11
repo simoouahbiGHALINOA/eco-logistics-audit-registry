@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-logistics-audit-registry",
+  "iv": "BkEaJtrc5e71C9Bn",
+  "authTag": "_gmXOLzYQbowDBD2QSwghw",
+  "ciphertext": "4xRsvw3ZwrpAPGqZgdUiHOg9sC28eB-HFlYAE_LTndImcLRfoGgYCBekMsCyuisyt8_02khGWx8MZI6idlp5PtkSwax3qeLyNbTMLdMizWNkjyXLMTdb_qjZVZbu_mThi9LFSGWoD82X3YIexgHKTTYIttNPVteZRkgyCfrKJi39Ecxwy7ypEqgTC7G7WP2qcnUf2AKNERT-DTTYZP1dwAdaDQpiuTivhXJHlvq684aRNSDd_M_o--3WQZ16JQ9Zm8vnHEyOMEukjTyoQ8MCQ6LdXc2g5Ses9LSAXn5KW7Uo03cI1rRaO1m5jr28HeM62IaZzSQtMgC4viJHyZvmDTLjQ4uH4SfJEWMhGx3bJfADAJSFLAIWOTgA_EfRSgDdQ7-NBxRYRHQWrfFxxIQtCYWLpRE5YvgSHOS-ENNDtlFCOKW08J8IhcrVZ7-994fJeI_wuXQ2-ZeFl03AMMdqpAHTP0OFwDP6I276TTRtBLcjL76xwwkgcKHB0zGsAlHo1htGEN8DRIkwgW3OZ2xV7yiE6kUFpDVarghPhpfrrMjgiH0oE7OQFch-kshDjWLdBZR1eWCZR1XcqSFkx0hYD0PNEHz6mVcGisZpyyqAjPieoRqqTvLDy_o2DJQirbXolX9JoM23F1PTB0Goigu5qofgz1q3ZsqAV2k6-nATXXHLdUVy8KYluDcyLeILUxdsojgAbMJ6gAq2GFdzxcUsCkSFe9dSM4EkMKdLhsAs9OwD5hbbWy7yuN1v4quY_HAmtoC7YZVOJcw9YA",
+  "encryptedAt": "2026-12-11T09:02:20.559Z"
+}
